@@ -12,7 +12,7 @@
         "spryker/symfony": "*"
     },
     "suggest": {
-        "spryker/symfony": "Required for Symfony HttpFoundation Request typehinting in plugin interfaces."
+        "spryker/symfony": "Required for Symfony HttpFoundation Request and Symfony Form FormBuilderInterface typehinting in plugin interfaces."
     },
     "autoload": {
         "psr-4": {
